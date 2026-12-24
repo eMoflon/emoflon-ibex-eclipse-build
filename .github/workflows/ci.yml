@@ -489,7 +489,7 @@ jobs:
   # Build Eclipse eMoflon Windows user
   build-windows-user:
     needs: [create-splash-image, collect-github-api-artifacts]
-    runs-on: [windows-2022]
+    runs-on: [windows-2025]
     steps:
       - name: Start message
         run: echo "Started CI build (Eclipse eMoflon Windows user)."
@@ -533,7 +533,7 @@ jobs:
   # Build Eclipse eMoflon Windows dev
   build-windows-dev:
     needs: [create-splash-image, collect-github-api-artifacts]
-    runs-on: [windows-2022]
+    runs-on: [windows-2025]
     steps:
       - name: Start message
         run: echo "Started CI build (Eclipse eMoflon Windows dev)."
@@ -577,7 +577,7 @@ jobs:
   # Build Eclipse eMoflon Windows dev HiPE
   build-windows-dev-hipe:
     needs: [create-splash-image, collect-github-api-artifacts]
-    runs-on: [windows-2022]
+    runs-on: [windows-2025]
     steps:
       - name: Start message
         run: echo "Started CI build (Eclipse eMoflon Windows dev HiPE)."
